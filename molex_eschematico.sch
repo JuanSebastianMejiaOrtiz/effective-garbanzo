@@ -5625,20 +5625,20 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <part name="SUPPLY3" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 <part name="R_02" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="R_03" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
-<part name="R10" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
+<part name="R_07" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="R11" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="SUPPLY7" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 <part name="R_05" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="R_06" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="X3" library="con-molex" library_urn="urn:adsk.eagle:library:165" deviceset="53?-02" device="261" package3d_urn="urn:adsk.eagle:package:8078537/1"/>
 <part name="SUPPLY8" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
-<part name="R12" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
-<part name="R13" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
-<part name="R15" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="R1206" package3d_urn="urn:adsk.eagle:package:23540/2"/>
-<part name="R14" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
+<part name="RVAMP" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
+<part name="RVCC" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
+<part name="R_08" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="R1206" package3d_urn="urn:adsk.eagle:package:23540/2"/>
+<part name="RGND" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="SUPPLY9" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 <part name="SUPPLY10" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
-<part name="R16" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
+<part name="RGND1" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="SUPPLY11" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 <part name="SUPPLY12" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 </parts>
@@ -5815,7 +5815,7 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <attribute name="NAME" x="92.71" y="72.6186" size="1.778" layer="95"/>
 <attribute name="VALUE" x="92.71" y="67.818" size="1.778" layer="96"/>
 </instance>
-<instance part="R10" gate="G$1" x="96.52" y="60.96" smashed="yes">
+<instance part="R_07" gate="G$1" x="96.52" y="60.96" smashed="yes">
 <attribute name="NAME" x="92.71" y="62.4586" size="1.778" layer="95"/>
 <attribute name="VALUE" x="92.71" y="57.658" size="1.778" layer="96"/>
 </instance>
@@ -5831,15 +5831,15 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <attribute name="NAME" x="92.71" y="82.7786" size="1.778" layer="95"/>
 <attribute name="VALUE" x="92.71" y="77.978" size="1.778" layer="96"/>
 </instance>
-<instance part="R13" gate="G$1" x="127" y="30.48" smashed="yes" rot="R90">
+<instance part="RVCC" gate="G$1" x="127" y="30.48" smashed="yes" rot="R90">
 <attribute name="NAME" x="125.5014" y="26.67" size="1.778" layer="95" rot="R90"/>
 <attribute name="VALUE" x="130.302" y="26.67" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R15" gate="G$1" x="109.22" y="60.96" smashed="yes">
+<instance part="R_08" gate="G$1" x="109.22" y="60.96" smashed="yes">
 <attribute name="NAME" x="105.41" y="62.4586" size="1.778" layer="95"/>
 <attribute name="VALUE" x="105.41" y="57.658" size="1.778" layer="96"/>
 </instance>
-<instance part="R14" gate="G$1" x="132.08" y="30.48" smashed="yes" rot="R90">
+<instance part="RGND" gate="G$1" x="132.08" y="30.48" smashed="yes" rot="R90">
 <attribute name="NAME" x="130.5814" y="26.67" size="1.778" layer="95" rot="R90"/>
 <attribute name="VALUE" x="135.382" y="26.67" size="1.778" layer="96" rot="R90"/>
 </instance>
@@ -5849,7 +5849,7 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <instance part="SUPPLY10" gate="GND" x="132.08" y="40.64" smashed="yes" rot="R180">
 <attribute name="VALUE" x="133.985" y="43.815" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="R16" gate="G$1" x="137.16" y="30.48" smashed="yes" rot="R90">
+<instance part="RGND1" gate="G$1" x="137.16" y="30.48" smashed="yes" rot="R90">
 <attribute name="NAME" x="135.6614" y="26.67" size="1.778" layer="95" rot="R90"/>
 <attribute name="VALUE" x="140.462" y="26.67" size="1.778" layer="96" rot="R90"/>
 </instance>
@@ -5961,22 +5961,22 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <pinref part="R_02" gate="G$1" pin="2"/>
 </segment>
 <segment>
-<pinref part="R14" gate="G$1" pin="2"/>
+<pinref part="RGND" gate="G$1" pin="2"/>
 <pinref part="SUPPLY10" gate="GND" pin="GND"/>
 <wire x1="132.08" y1="35.56" x2="132.08" y2="38.1" width="0.1524" layer="91"/>
 </segment>
 <segment>
-<pinref part="R14" gate="G$1" pin="1"/>
+<pinref part="RGND" gate="G$1" pin="1"/>
 <pinref part="SUPPLY9" gate="GND" pin="GND"/>
 <wire x1="132.08" y1="25.4" x2="132.08" y2="22.86" width="0.1524" layer="91"/>
 </segment>
 <segment>
-<pinref part="R16" gate="G$1" pin="2"/>
+<pinref part="RGND1" gate="G$1" pin="2"/>
 <pinref part="SUPPLY12" gate="GND" pin="GND"/>
 <wire x1="137.16" y1="35.56" x2="137.16" y2="38.1" width="0.1524" layer="91"/>
 </segment>
 <segment>
-<pinref part="R16" gate="G$1" pin="1"/>
+<pinref part="RGND1" gate="G$1" pin="1"/>
 <pinref part="SUPPLY11" gate="GND" pin="GND"/>
 <wire x1="137.16" y1="25.4" x2="137.16" y2="22.86" width="0.1524" layer="91"/>
 </segment>
@@ -6003,12 +6003,12 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <label x="60.96" y="114.3" size="1.778" layer="95" xref="yes"/>
 </segment>
 <segment>
-<pinref part="R13" gate="G$1" pin="2"/>
+<pinref part="RVCC" gate="G$1" pin="2"/>
 <wire x1="127" y1="35.56" x2="127" y2="38.1" width="0.1524" layer="91"/>
 <label x="127" y="38.1" size="1.778" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
-<pinref part="R13" gate="G$1" pin="1"/>
+<pinref part="RVCC" gate="G$1" pin="1"/>
 <wire x1="127" y1="25.4" x2="127" y2="22.86" width="0.1524" layer="91"/>
 <label x="127" y="22.86" size="1.778" layer="95" rot="R270" xref="yes"/>
 </segment>
@@ -6146,7 +6146,7 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <label x="66.04" y="17.78" size="1.778" layer="95" xref="yes"/>
 </segment>
 <segment>
-<pinref part="R10" gate="G$1" pin="1"/>
+<pinref part="R_07" gate="G$1" pin="1"/>
 <wire x1="91.44" y1="60.96" x2="88.9" y2="60.96" width="0.1524" layer="91"/>
 <label x="88.9" y="60.96" size="1.778" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -6308,16 +6308,16 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 </net>
 <net name="N$16" class="0">
 <segment>
-<pinref part="R10" gate="G$1" pin="2"/>
+<pinref part="R_07" gate="G$1" pin="2"/>
 <wire x1="101.6" y1="60.96" x2="104.14" y2="60.96" width="0.1524" layer="91"/>
-<pinref part="R15" gate="G$1" pin="1"/>
+<pinref part="R_08" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="N$19" class="0">
 <segment>
 <pinref part="RLED1" gate="G$1" pin="1"/>
 <wire x1="116.84" y1="60.96" x2="114.3" y2="60.96" width="0.1524" layer="91"/>
-<pinref part="R15" gate="G$1" pin="2"/>
+<pinref part="R_08" gate="G$1" pin="2"/>
 </segment>
 </net>
 </nets>
@@ -6359,7 +6359,7 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <instance part="SUPPLY8" gate="GND" x="48.26" y="-2.54" smashed="yes">
 <attribute name="VALUE" x="46.355" y="-5.715" size="1.778" layer="96"/>
 </instance>
-<instance part="R12" gate="G$1" x="68.58" y="20.32" smashed="yes">
+<instance part="RVAMP" gate="G$1" x="68.58" y="20.32" smashed="yes">
 <attribute name="NAME" x="64.77" y="21.8186" size="1.778" layer="95"/>
 <attribute name="VALUE" x="64.77" y="17.018" size="1.778" layer="96"/>
 </instance>
@@ -6427,7 +6427,7 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 </net>
 <net name="VAMP" class="0">
 <segment>
-<pinref part="R12" gate="G$1" pin="2"/>
+<pinref part="RVAMP" gate="G$1" pin="2"/>
 <wire x1="73.66" y1="20.32" x2="76.2" y2="20.32" width="0.1524" layer="91"/>
 <label x="76.2" y="20.32" size="1.778" layer="95" xref="yes"/>
 </segment>
@@ -6439,7 +6439,7 @@ wire to board 1.25 mm (.049 inch) pitch header</description>
 <wire x1="53.34" y1="20.32" x2="50.8" y2="20.32" width="0.1524" layer="91"/>
 <wire x1="53.34" y1="20.32" x2="63.5" y2="20.32" width="0.1524" layer="91"/>
 <junction x="53.34" y="20.32"/>
-<pinref part="R12" gate="G$1" pin="1"/>
+<pinref part="RVAMP" gate="G$1" pin="1"/>
 <label x="63.5" y="20.32" size="1.778" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
