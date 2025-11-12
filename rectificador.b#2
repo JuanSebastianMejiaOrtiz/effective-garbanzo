@@ -1723,20 +1723,20 @@ design rules under a new name.</description>
 <attribute name="NAME" x="8.763" y="30.353" size="1.27" layer="25" ratio="10" rot="R180"/>
 <attribute name="POPULARITY" value="2" x="7.62" y="27.94" size="1.778" layer="27" rot="R180" display="off"/>
 </element>
-<element name="C1" library="rcl" library_urn="urn:adsk.eagle:library:334" package="C050-024X044" package3d_urn="urn:adsk.eagle:package:23643/1" value="" x="26.67" y="29.21" smashed="yes" rot="R90">
-<attribute name="NAME" x="25.273" y="27.051" size="1.27" layer="25" ratio="10" rot="R90"/>
-<attribute name="POPULARITY" value="14" x="26.67" y="29.21" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="SPICEPREFIX" value="C" x="26.67" y="29.21" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="VALUE" x="29.337" y="27.051" size="1.27" layer="27" ratio="10" rot="R90"/>
+<element name="C1" library="rcl" library_urn="urn:adsk.eagle:library:334" package="C050-024X044" package3d_urn="urn:adsk.eagle:package:23643/1" value="" x="25.4" y="24.13" smashed="yes" rot="R90">
+<attribute name="NAME" x="24.003" y="21.971" size="1.27" layer="25" ratio="10" rot="R90"/>
+<attribute name="POPULARITY" value="14" x="25.4" y="24.13" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SPICEPREFIX" value="C" x="25.4" y="24.13" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="28.067" y="21.971" size="1.27" layer="27" ratio="10" rot="R90"/>
 </element>
-<element name="X3" library="con-ptr500" library_urn="urn:adsk.eagle:library:181" package="AK300/2" package3d_urn="urn:adsk.eagle:package:9881/1" value="" x="46.99" y="27.94" smashed="yes" rot="R90">
-<attribute name="MF" value="" x="46.99" y="27.94" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="MPN" value="" x="46.99" y="27.94" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="NAME" x="40.259" y="22.86" size="1.778" layer="25" ratio="10" rot="R90"/>
-<attribute name="OC_FARNELL" value="unknown" x="46.99" y="27.94" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="OC_NEWARK" value="unknown" x="46.99" y="27.94" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="POPULARITY" value="16" x="46.99" y="27.94" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="VALUE" x="55.626" y="22.86" size="1.778" layer="27" ratio="10" rot="R90"/>
+<element name="X3" library="con-ptr500" library_urn="urn:adsk.eagle:library:181" package="AK300/2" package3d_urn="urn:adsk.eagle:package:9881/1" value="" x="41.91" y="24.13" smashed="yes" rot="R90">
+<attribute name="MF" value="" x="41.91" y="24.13" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="" x="41.91" y="24.13" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="35.179" y="19.05" size="1.778" layer="25" ratio="10" rot="R90"/>
+<attribute name="OC_FARNELL" value="unknown" x="41.91" y="24.13" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="OC_NEWARK" value="unknown" x="41.91" y="24.13" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="POPULARITY" value="16" x="41.91" y="24.13" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="50.546" y="19.05" size="1.778" layer="27" ratio="10" rot="R90"/>
 </element>
 <element name="SW1" library="special" library_urn="urn:adsk.eagle:library:367" package="EDG-02" package3d_urn="urn:adsk.eagle:package:26654/2" value="" x="39.37" y="7.62" smashed="yes" rot="R270">
 <attribute name="NAME" x="44.704" y="10.922" size="1.27" layer="25" ratio="10" rot="R270"/>
@@ -1755,9 +1755,9 @@ design rules under a new name.</description>
 <contactref element="X3" pad="2"/>
 <contactref element="C1" pad="2"/>
 <contactref element="PAD4" pad="1"/>
-<wire x1="46.9392" y1="30.48" x2="46.99" y2="30.4292" width="0.6096" layer="16"/>
-<wire x1="26.67" y1="31.75" x2="46.9392" y2="30.48" width="0" layer="19" extent="16-16"/>
-<wire x1="7.62" y1="27.94" x2="26.67" y2="31.75" width="0" layer="19" extent="1-1"/>
+<wire x1="41.8592" y1="26.67" x2="41.91" y2="26.6192" width="0.6096" layer="16"/>
+<wire x1="25.4" y1="26.67" x2="41.8592" y2="26.67" width="0" layer="19" extent="16-16"/>
+<wire x1="7.62" y1="27.94" x2="25.4" y2="26.67" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="6">
 <contactref element="X2" pad="1"/>
@@ -1774,8 +1774,8 @@ design rules under a new name.</description>
 <contactref element="PAD2" pad="1"/>
 <contactref element="C1" pad="1"/>
 <contactref element="X3" pad="1"/>
-<wire x1="26.67" y1="26.67" x2="46.99" y2="25.4254" width="0" layer="19" extent="1-1"/>
-<wire x1="7.62" y1="20.32" x2="26.67" y2="26.67" width="0" layer="19" extent="1-1"/>
+<wire x1="25.4" y1="21.59" x2="41.91" y2="21.6154" width="0" layer="19" extent="1-1"/>
+<wire x1="7.62" y1="20.32" x2="25.4" y2="21.59" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="VSIN">
 <contactref element="PAD1" pad="1"/>

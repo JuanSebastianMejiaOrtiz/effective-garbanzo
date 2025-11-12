@@ -5160,12 +5160,12 @@ Es handelt sich hierbei um AK500 in horizontaler Ausführung.&lt;p&gt;
 <part name="SUPPLY5" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 <part name="X1" library="con-ptr500" library_urn="urn:adsk.eagle:library:181" deviceset="AK300/2" device="" package3d_urn="urn:adsk.eagle:package:9881/1"/>
 <part name="SUPPLY6" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
-<part name="X2" library="con-ptr500" library_urn="urn:adsk.eagle:library:181" deviceset="AK300/2" device="" package3d_urn="urn:adsk.eagle:package:9881/1"/>
-<part name="SUPPLY8" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 <part name="RAMP2_1" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="IC3" library="linear" library_urn="urn:adsk.eagle:library:262" deviceset="LM324" device="D" package3d_urn="urn:adsk.eagle:package:16406/2"/>
 <part name="R_08" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
 <part name="R10" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-US_" device="0204/7" package3d_urn="urn:adsk.eagle:package:23498/2"/>
+<part name="X2" library="con-ptr500" library_urn="urn:adsk.eagle:library:181" deviceset="AK300/3" device="" package3d_urn="urn:adsk.eagle:package:9878/1"/>
+<part name="SUPPLY8" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -5885,16 +5885,6 @@ Es handelt sich hierbei um AK500 in horizontaler Ausführung.&lt;p&gt;
 <attribute name="NAME" x="64.77" y="21.8186" size="1.778" layer="95"/>
 <attribute name="VALUE" x="64.77" y="17.018" size="1.778" layer="96"/>
 </instance>
-<instance part="X2" gate="-1" x="53.34" y="-2.54" smashed="yes" rot="R180">
-<attribute name="NAME" x="54.61" y="-3.429" size="1.778" layer="95"/>
-</instance>
-<instance part="X2" gate="-2" x="53.34" y="2.54" smashed="yes" rot="R180">
-<attribute name="NAME" x="54.61" y="1.651" size="1.778" layer="95"/>
-<attribute name="VALUE" x="57.15" y="6.223" size="1.778" layer="96" rot="R180"/>
-</instance>
-<instance part="SUPPLY8" gate="GND" x="43.18" y="2.54" smashed="yes" rot="R270">
-<attribute name="VALUE" x="40.005" y="4.445" size="1.778" layer="96" rot="R270"/>
-</instance>
 <instance part="RAMP2_1" gate="G$1" x="45.72" y="33.02" smashed="yes">
 <attribute name="NAME" x="41.91" y="34.5186" size="1.778" layer="95"/>
 <attribute name="VALUE" x="41.91" y="29.718" size="1.778" layer="96"/>
@@ -5904,6 +5894,19 @@ Es handelt sich hierbei um AK500 in horizontaler Ausführung.&lt;p&gt;
 <attribute name="VALUE" x="45.72" y="15.24" size="1.778" layer="96"/>
 </instance>
 <instance part="IC3" gate="P" x="43.18" y="20.32" smashed="yes"/>
+<instance part="X2" gate="-1" x="58.42" y="-5.08" smashed="yes" rot="R180">
+<attribute name="NAME" x="59.69" y="-5.969" size="1.778" layer="95"/>
+</instance>
+<instance part="X2" gate="-2" x="58.42" y="0" smashed="yes" rot="R180">
+<attribute name="NAME" x="59.69" y="-0.889" size="1.778" layer="95"/>
+</instance>
+<instance part="X2" gate="-3" x="58.42" y="5.08" smashed="yes" rot="R180">
+<attribute name="NAME" x="59.69" y="4.191" size="1.778" layer="95"/>
+<attribute name="VALUE" x="62.23" y="8.763" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="SUPPLY8" gate="GND" x="50.8" y="-10.16" smashed="yes">
+<attribute name="VALUE" x="48.895" y="-13.335" size="1.778" layer="96"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -5931,8 +5934,9 @@ Es handelt sich hierbei um AK500 in horizontaler Ausführung.&lt;p&gt;
 <pinref part="IC3" gate="P" pin="V-"/>
 </segment>
 <segment>
-<pinref part="X2" gate="-2" pin="KL"/>
-<wire x1="48.26" y1="2.54" x2="45.72" y2="2.54" width="0.1524" layer="91"/>
+<pinref part="X2" gate="-1" pin="KL"/>
+<wire x1="53.34" y1="-5.08" x2="50.8" y2="-5.08" width="0.1524" layer="91"/>
+<wire x1="50.8" y1="-5.08" x2="50.8" y2="-7.62" width="0.1524" layer="91"/>
 <pinref part="SUPPLY8" gate="GND" pin="GND"/>
 </segment>
 </net>
@@ -5944,9 +5948,9 @@ Es handelt sich hierbei um AK500 in horizontaler Ausführung.&lt;p&gt;
 <pinref part="IC3" gate="A" pin="-IN"/>
 </segment>
 <segment>
-<pinref part="X2" gate="-1" pin="KL"/>
-<wire x1="48.26" y1="-2.54" x2="45.72" y2="-2.54" width="0.1524" layer="91"/>
-<label x="45.72" y="-2.54" size="1.778" layer="95" rot="R180" xref="yes"/>
+<pinref part="X2" gate="-2" pin="KL"/>
+<wire x1="53.34" y1="0" x2="50.8" y2="0" width="0.1524" layer="91"/>
+<label x="50.8" y="0" size="1.778" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="VCC" class="0">
@@ -5954,6 +5958,11 @@ Es handelt sich hierbei um AK500 in horizontaler Ausführung.&lt;p&gt;
 <wire x1="43.18" y1="27.94" x2="45.72" y2="27.94" width="0.1524" layer="91"/>
 <label x="45.72" y="27.94" size="1.778" layer="95" xref="yes"/>
 <pinref part="IC3" gate="P" pin="V+"/>
+</segment>
+<segment>
+<pinref part="X2" gate="-3" pin="KL"/>
+<wire x1="53.34" y1="5.08" x2="50.8" y2="5.08" width="0.1524" layer="91"/>
+<label x="50.8" y="5.08" size="1.778" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="VAMP" class="0">
