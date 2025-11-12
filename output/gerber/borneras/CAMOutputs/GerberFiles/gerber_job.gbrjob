@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2025-11-12T11:36:44Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.6.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.57,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "eschematico"
+        },
+        "Owner": "Juan Mejia <juan.mejiao1@udea.edu.co>",
+        "Size": {
+            "X": 56.82,
+            "Y": 66.03
+        }
+    }
+}
